@@ -36,7 +36,7 @@ Ce projet est personnel, bénévole et non commercial. Il n'a aucun lien avec La
 
 ## Données personnelles
 
-Le quiz lui-même ne collecte aucune donnée personnelle et n'utilise ni publicité ni outil de mesure d'audience. Les réglages et les questions déjà vues restent dans le navigateur du joueur. Le site est hébergé par GitHub Pages, qui peut enregistrer des données techniques de connexion.
+Le quiz lui-même ne collecte aucune donnée personnelle et n'utilise ni publicité ni outil de mesure d'audience. Les réglages et les questions déjà vues restent dans le navigateur du joueur. Le site est hébergé par Netlify, qui peut enregistrer des données techniques de connexion.
 
 ## Technique
 
