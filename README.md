@@ -13,12 +13,12 @@ Le quiz teste des connaissances, pas des opinions. Il ne dit pas pour qui voter 
 ## Comment ça marche ?
 
 - 322 questions réparties en huit thèmes
-- Des parties de 10 ou 20 questions, tirées au hasard
+- Des parties de 10 ou 20 questions : les mesures phares d'abord, les plus insolites pour les habitués
 - Pas de répétition tant que toutes les questions n'ont pas été posées
 - Une explication après chaque réponse
 - Un corrigé final, avec un lien vers la mesure concernée dans le programme
 - Un profil à découvrir selon son score
-- Quatre ambiances : jeu vidéo, jeu de société, cahier d'école et réseaux sociaux
+- Quatre univers au choix dès l'accueil : scolaire, gamer, jeux de société ou influ
 
 ## D'où viennent les questions ?
 
@@ -28,7 +28,7 @@ Les questions, les illustrations et le code ont été réalisés avec l'aide d'u
 
 ## Une erreur ?
 
-C'est possible, et toute correction est bienvenue. Ouvrez un ticket dans l'onglet « Issues » en indiquant la question concernée et, si possible, le passage du programme.
+C'est possible, et toute correction est bienvenue. Ouvre un ticket dans l'onglet « Issues » en indiquant la question concernée et, si possible, le passage du programme.
 
 ## Indépendance
 
