@@ -19,7 +19,7 @@ Le quiz teste des connaissances, pas des opinions. Il ne dit pas pour qui voter 
 - Pas de répétition tant que toutes les questions n'ont pas été posées
 - Une explication après chaque réponse
 - Un corrigé final, avec un lien vers la mesure concernée dans le programme
-- Un profil à découvrir selon son score, à partager avec un message prêt à envoyer ou une carte image
+- Un profil à découvrir selon son score, à partager sur WhatsApp, Instagram, Bluesky, Mastodon, TikTok ou Snapchat, avec un message prêt à envoyer ou une carte image
 - Quatre univers au choix dès l'accueil : scolaire, gamer, jeux de société ou influ
 - Toutes les questions et leurs réponses sur une page à part : https://tasluleprogramme.fr/mesures.html
 

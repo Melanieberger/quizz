@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="Es-tu plutôt scolaire, gamer, jeux de société ou influ ? Choisis ton univers et teste-toi sur plus de 300 questions.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<style>@font-face{font-family:'Figtree';font-weight:300 900;font-display:swap;src:url(fonts/figtree-300-2f696ce7.woff2) format('woff2')}@font-face{font-family:'Press Start 2P';font-weight:400;font-display:swap;src:url(fonts/press-start-2p-400-a0c572a3.woff2) format('woff2')}@font-face{font-family:'VT323';font-weight:400;font-display:swap;src:url(fonts/vt323-400-9603aac2.woff2) format('woff2')}@font-face{font-family:'Playwrite FR Moderne';font-weight:400;font-display:swap;src:url(fonts/playwrite-fr-moderne-400-2ce1b3f2.woff2) format('woff2')}@font-face{font-family:'Andika';font-weight:400;font-display:swap;src:url(fonts/andika-400-5bbe3e63.woff2) format('woff2')}@font-face{font-family:'Andika';font-weight:700;font-display:swap;src:url(fonts/andika-700-b0ceed44.woff2) format('woff2')}@font-face{font-family:'Lilita One';font-weight:400;font-display:swap;src:url(fonts/lilita-one-400-ac43f39e.woff2) format('woff2')}@font-face{font-family:'Nunito';font-weight:200 1000;font-display:swap;src:url(fonts/nunito-200-ec36c62c.woff2) format('woff2')}</style>
+<style>@font-face{font-family:'Figtree';font-weight:300 900;font-display:swap;src:url(fonts/figtree-300-58202165.woff2) format('woff2')}@font-face{font-family:'Press Start 2P';font-weight:400;font-display:swap;src:url(fonts/press-start-2p-400-beeb9e71.woff2) format('woff2')}@font-face{font-family:'VT323';font-weight:400;font-display:swap;src:url(fonts/vt323-400-ff193535.woff2) format('woff2')}@font-face{font-family:'Playwrite FR Moderne';font-weight:400;font-display:swap;src:url(fonts/playwrite-fr-moderne-400-d9fd9879.woff2) format('woff2')}@font-face{font-family:'Andika';font-weight:400;font-display:swap;src:url(fonts/andika-400-98b39a62.woff2) format('woff2')}@font-face{font-family:'Andika';font-weight:700;font-display:swap;src:url(fonts/andika-700-1f094f02.woff2) format('woff2')}@font-face{font-family:'Lilita One';font-weight:400;font-display:swap;src:url(fonts/lilita-one-400-c18c594c.woff2) format('woff2')}@font-face{font-family:'Nunito';font-weight:200 1000;font-display:swap;src:url(fonts/nunito-200-a16c3637.woff2) format('woff2')}</style>
 <style>
 *{box-sizing:border-box;min-width:0}
 body[data-look=jeu]{--bg:#8be3ea;--ink:#1f1a3d;--acc:#c9184f;--onacc:#fff;--band:#5a3427;--onband:#fff3d9;--card:#fffaf0;--soft:#ffe27a;--t:'Press Start 2P','Courier New',monospace;--f:VT323,'Courier New',monospace;font-size:24px;line-height:1.25}
@@ -241,7 +241,7 @@ button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
 .foot{padding-block:26px 40px;font-size:15px}.foot p{max-width:80ch}
 [data-look=jeu] #card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;align-items:center;background:var(--card);padding:14px 18px;margin:22px 4px 0;box-shadow:0 -4px 0 var(--ink),0 4px 0 var(--ink),-4px 0 0 var(--ink),4px 0 0 var(--ink)}#card u{height:16px;border:3px solid var(--ink);background:linear-gradient(90deg,var(--acc) var(--w),#d6cfe0 0)}
 @media(max-width:720px){.res{grid-template-columns:minmax(0,1fr)}.med{max-width:250px;margin:auto;width:100%}}
-.defi{margin-top:22px;font-weight:800}.go{margin-top:12px}.nets{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.nets .btn{min-height:44px;padding:8px 16px;font-size:15px}[data-look=jeu] .nets .btn{font-size:21px}#said:not(:empty){margin-top:12px}.carte{margin-top:16px}.carte img{display:block;width:min(100%,330px);height:auto;border:3px solid var(--ink);border-radius:12px;background:var(--card)}.carte p{margin-top:8px;font-size:15px;max-width:46ch}[data-look=jeu] .carte p{font-size:21px}
+.defi{margin-top:22px;font-weight:800}.go{margin-top:12px}.nets{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.nets a{text-decoration:none;display:inline-flex;align-items:center}.nets .btn{min-height:44px;padding:8px 16px;font-size:15px}[data-look=jeu] .nets .btn{font-size:21px}#said:not(:empty){margin-top:12px}.carte{margin-top:16px}.carte img{display:block;width:min(100%,330px);height:auto;border:3px solid var(--ink);border-radius:12px;background:var(--card)}.carte p{margin-top:8px;font-size:15px;max-width:46ch}[data-look=jeu] .carte p{font-size:21px}
 </style>
 <section id="end" hidden><div class="wrap res"><div class="med" id="med"></div><div>
 <p class="score" id="score"></p><h1 id="pn" tabindex="-1" style="outline:0"></h1><p id="pt"></p><p id="ps"></p><div id="card"></div>
@@ -761,8 +761,9 @@ const full=()=>msg()+' '+SHARE;
 const EN=encodeURIComponent;
 const mobile=()=>matchMedia('(pointer:coarse)').matches;
 function nets(){
- const t=msg(),L=[['WhatsApp','https://wa.me/?text='+EN(full())],['Facebook','https://www.facebook.com/sharer/sharer.php?u='+EN(SHARE)],['Bluesky','https://bsky.app/intent/compose?text='+EN(full())],['X','https://x.com/intent/post?text='+EN(t)+'&url='+EN(SHARE)]];
- $('nets').innerHTML=L.map(([n,u])=>`<a class="btn alt" target="_blank" rel="noopener" href="${u.replace(/&/g,'&amp;')}">${n}</a>`).join('')+'<button class="btn alt" id="copy">Copier le message</button>';
+ const t=msg(),L=[['WhatsApp','https://wa.me/?text='+EN(full())],['Instagram','insta'],['Bluesky','https://bsky.app/intent/compose?text='+EN(full())],['Mastodon','https://share.joinmastodon.org/#text='+EN(full())],['TikTok','tiktok'],['Snapchat','https://www.snapchat.com/share?link='+EN(SHARE)]];
+ $('nets').innerHTML=L.map(([n,u])=>u.startsWith('http')?`<a class="btn alt" target="_blank" rel="noopener" href="${u.replace(/&/g,'&amp;')}">${n}</a>`:`<button class="btn alt" data-net="${u}">${n}</button>`).join('')+'<button class="btn alt" id="copy">Copier le message</button>';
+ all('[data-net]').forEach(b=>b.onclick=()=>carte(b.dataset.net));
  $('nets').hidden=false;
  $('copy').onclick=async()=>{FX.clic();try{await navigator.clipboard.writeText(full());$('said').textContent='Copié, il n’y a plus qu’à le coller où tu veux.'}catch(e){$('said').textContent=full()}};
 }
@@ -815,13 +816,15 @@ async function draw(){
 }
 const key=()=>{const r=prof();return look+'|'+r.s+'|'+r.n+'|'+(look=='jeu'&&!PX.kez?0:1)};
 function prep(){const k=key();if(CARD&&CARD.k==k)return CARD.p;const p=draw().catch(()=>null);CARD={k,p};return p}
-$('carte').onclick=async()=>{FX.clic();$('said').textContent='';const b=await prep();
+const HOW={insta:m=>m?'Pour Instagram : choisis Instagram dans le menu, publie la carte en story et ajoute l’autocollant «&nbsp;Lien&nbsp;» avec tasluleprogramme.fr.':'Pour Instagram : envoie la carte sur ton téléphone, publie-la en story et ajoute l’autocollant «&nbsp;Lien&nbsp;» avec tasluleprogramme.fr.',tiktok:m=>m?'Pour TikTok : choisis TikTok dans le menu, publie la carte en photo et mets le lien tasluleprogramme.fr dans la description.':'Pour TikTok : envoie la carte sur ton téléphone, publie-la en photo et mets le lien tasluleprogramme.fr dans la description.'};
+$('carte').onclick=()=>carte();
+async function carte(net){FX.clic();$('said').textContent='';const b=await prep();
  if(!b){$('said').textContent='La carte n’a pas pu être créée sur cet appareil.';return}
  const name='mon-profil-tasluleprogramme.png',f=new File([b],name,{type:'image/png'}),u=URL.createObjectURL(b);
- $('cbox').innerHTML=`<img src="${u}" alt="Ta carte : ${AA()[prof().p][2]}, ${$('score').textContent}" width="1080" height="1350"><p>Publie-la en story ou en statut, avec le lien tasluleprogramme.fr. ${mobile()?'Si besoin, appuie longuement sur l’image pour l’enregistrer.':'Si le téléchargement ne s’est pas lancé, clic droit sur l’image puis «&nbsp;Enregistrer l’image&nbsp;».'}</p>`;$('cbox').hidden=false;
+ $('cbox').innerHTML=`<img src="${u}" alt="Ta carte : ${AA()[prof().p][2]}, ${$('score').textContent}" width="1080" height="1350"><p>${net?HOW[net](mobile()):'Publie-la en story ou en statut, avec le lien tasluleprogramme.fr.'} ${mobile()?'Si besoin, appuie longuement sur l’image pour l’enregistrer.':'Si le téléchargement ne s’est pas lancé, clic droit sur l’image puis «&nbsp;Enregistrer l’image&nbsp;».'}</p>`;$('cbox').hidden=false;
  if(DL){try{const k=await DL.save({filename:name,data:b});if(k.status=='saved')$('said').textContent='Ta carte est enregistrée.'}catch(e){}return}
  if(mobile()&&navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f],text:full()});return}catch(e){if(e.name=='AbortError')return}}
- if(!mobile()&&!window.claude){const a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();$('said').textContent='Ta carte est téléchargée.'}};
+ if(!mobile()&&!window.claude){const a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();$('said').textContent='Ta carte est téléchargée.'}}
 addEventListener('keydown',e=>{if(choix||S.v!='play'||e.ctrlKey||e.metaKey||e.altKey)return;const k='abcd'.indexOf(e.key.toLowerCase()),n='1234'.indexOf(e.key),j=k>=0?k:n;if(j>=0&&e.key.length==1)answer(S.o[S.i][j])});
 const fromHash=()=>{const h=location.hash.slice(1);return OK[h]?h:null};
 addEventListener('hashchange',()=>{const h=fromHash();if(h&&h!=look)setLook(h)});
